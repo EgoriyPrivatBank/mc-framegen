@@ -1,0 +1,26 @@
+# Скачанные бинарники и JRE (не распространяем в репозитории)
+downloads/
+wineprefix/
+wineprefix-proton/
+build/
+logs/
+__pycache__/
+*.pyc
+
+# Клоны upstream-репозиториев (фиксируем коммиты в docs; скачиваются скриптом)
+src/anr/
+src/optiscaler/
+src/superresolution/
+src/wisteria/
+
+# Тестовые бинарники (DLL ANR/NVIDIA/SR, копии Minecraft-библиотек)
+tests/optiscaler-smoke/
+tests/mc-win/
+tests/winlibs/
+tests/fg-harness/*.class
+
+# Прочее
+*.log
+*.class
+.idea/
+.vscode/
